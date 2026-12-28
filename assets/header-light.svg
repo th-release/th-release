@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+  <title id="title">cth.release: native apps, network infrastructure, developer tools</title>
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="880" y1="40" x2="1080" y2="320">
+      <stop offset="0" stop-color="#0f1115" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#4a5cf0" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="20" fill="#fafafa" stroke="#e2e4e8"/>
+  <g fill="none" stroke="url(#line)" stroke-width="1">
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(0 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(10 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(20 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(30 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(40 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(50 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(60 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(70 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(80 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(90 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(100 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(110 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(120 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(130 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(140 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(150 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(160 980 180)"/>
+    <ellipse cx="980" cy="180" rx="140" ry="50" transform="rotate(170 980 180)"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="184" font-size="84" font-weight="600" letter-spacing="-3.5" fill="#0f1115">cth.release</text>
+    <text x="68" y="236" font-size="25" fill="#626874">Native apps, network infrastructure, developer tools.</text>
+  </g>
+</svg>
