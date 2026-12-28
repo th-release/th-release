@@ -43,6 +43,14 @@ A Spring Boot starter with the parts most backends need already in place.
 
 ## In development
 
+### [vexo-consensus](https://github.com/vexo-network/vexo-consensus) &nbsp; <sub>Go</sub>
+
+A modular consensus framework for building independent Proof-of-Stake networks. Co-developed with [anonymous-utils](https://github.com/anonymous-utils).
+
+- HotStuff-style BFT core with quorum certificates and three-chain finality.
+- Slashing, validator management, and light-client verification.
+- EVM execution through go-ethereum, plus IBC primitives.
+
 ### [null-term](https://github.com/null-variable/null-term) &nbsp; <sub>Rust</sub>
 
 A terminal that renders straight to the GPU, with no WebView or Electron.
