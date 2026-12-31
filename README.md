@@ -9,7 +9,7 @@ Open source at [null-variable](https://github.com/null-variable), mostly in Rust
 
 - **Backend and APIs**: authentication and permissions, admin features, file uploads, database design and migrations<br><sub>Java, Spring Boot, NestJS, Express, Go</sub>
 - **Infrastructure and networking**: reverse proxies, load balancing, TLS, container and server management tools<br><sub>Go, Rust, Docker, Kubernetes, nginx</sub>
-- **Desktop apps**: native apps for macOS, Windows, and Linux, including document editors and terminals<br><sub>Rust</sub>
+- **Desktop apps**: native apps for macOS, Windows, and Linux, including document editors and terminals<br><sub>Rust, Go</sub>
 - **Web frontends**: web apps and admin consoles<br><sub>TypeScript, React, Next.js</sub>
 - **AI tooling**: MCP servers, AI agent integration, and permission controls<br><sub>Rust, MCP</sub>
 - **Audio plugins**: VST3, CLAP, and Audio Unit plugins, and the tools to make them<br><sub>TypeScript, React, C++</sub>
@@ -50,6 +50,14 @@ A modular consensus framework for building independent Proof-of-Stake networks. 
 - HotStuff-style BFT core with quorum certificates and three-chain finality.
 - Slashing, validator management, and light-client verification.
 - EVM execution through go-ethereum, plus IBC primitives.
+
+### [go-pui](https://github.com/gosuda/go-pui) &nbsp; <sub>Go</sub>
+
+A GPU-accelerated UI framework for native desktop apps in Go, with no webview. A [GoSuda](https://github.com/gosuda) project with a design based on Zed's GPUI.
+
+- Draws with Metal on macOS, Vulkan on Linux, and Direct3D 12 on Windows.
+- Builds views from Go structs, with flexbox and grid layout.
+- Needs no cgo or C toolchain to build.
 
 ### [null-term](https://github.com/null-variable/null-term) &nbsp; <sub>Rust</sub>
 
